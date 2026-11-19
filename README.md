@@ -6,7 +6,7 @@
 
 Texter is an Android text editor with syntax highlighting, search, and a read-only Reader mode.
 
-> FYI: This project is fully vibe coded.
+> **FYI:** This project is fully vibe coded for my personal use and taste. It's shared publicly in case it's useful to you. Feel free to fork it and adapt it to your needs.
 
 ## Features
 
@@ -49,6 +49,6 @@ Kotlin, Jetpack Compose, Material 3, and Room.
 
 ## License
 
-MIT — see [`LICENSE`](LICENSE). The bundled Martian Mono Nerd Font is licensed separately under
-the SIL Open Font License 1.1 — see
+MIT ΓÇö see [`LICENSE`](LICENSE). The bundled Martian Mono Nerd Font is licensed separately under
+the SIL Open Font License 1.1 ΓÇö see
 [`app/licenses/MARTIAN_MONO_LICENSE.txt`](app/licenses/MARTIAN_MONO_LICENSE.txt).
