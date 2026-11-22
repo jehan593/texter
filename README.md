@@ -49,6 +49,6 @@ Kotlin, Jetpack Compose, Material 3, and Room.
 
 ## License
 
-MIT ΓÇö see [`LICENSE`](LICENSE). The bundled Martian Mono Nerd Font is licensed separately under
-the SIL Open Font License 1.1 ΓÇö see
+MIT — see [`LICENSE`](LICENSE). The bundled Martian Mono Nerd Font is licensed separately under
+the SIL Open Font License 1.1 — see
 [`app/licenses/MARTIAN_MONO_LICENSE.txt`](app/licenses/MARTIAN_MONO_LICENSE.txt).
