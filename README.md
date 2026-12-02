@@ -36,12 +36,11 @@ Install JDK 17 and Android SDK 35. Set `ANDROID_HOME` to your SDK folder, or set
 
 ```sh
 ./gradlew assembleDebug
-./gradlew assembleRelease
 ```
 
 On Windows, use `.\gradlew.bat` instead of `./gradlew`.
 
-APKs are written to `app/build/outputs/apk/debug/` and `app/build/outputs/apk/release/`.
+The APK is written to `app/build/outputs/apk/debug/`.
 
 ## Tech stack
 
